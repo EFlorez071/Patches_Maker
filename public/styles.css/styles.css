@@ -1,0 +1,416 @@
+:root {
+    --primary-color: #007bff; /* Azul vibrante para CTAs */
+    --primary-hover: #0056b3;
+    --text-color: #333333;
+    --bg-color: #ffffff;
+    --bg-light: #f8f9fa;
+    --input-border: #ced4da;
+    --font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    line-height: 1.6;
+}
+
+/* --- Navegación --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background-color: var(--bg-color);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.logo-icon {
+    width: 30px;
+    margin-right: 10px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #666;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+.btn-nav-primary {
+    background-color: var(--primary-color);
+    color: white !important;
+    padding: 8px 16px;
+    border-radius: 5px;
+}
+
+/* --- Layout Principal (Split Screen) --- */
+.main-container {
+    display: flex;
+    min-height: calc(100vh - 70px);
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.form-section {
+    flex: 1;
+    padding-right: 2rem;
+    max-width: 500px;
+}
+
+.image-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.big-logo {
+    max-width: 80%;
+    height: auto;
+    opacity: 0.9;
+}
+
+/* --- Formularios --- */
+h1 {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--input-border);
+    border-radius: 8px; /* Bordes redondeados como el wireframe */
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.btn-block {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 1rem;
+}
+
+.btn-block:hover {
+    background-color: var(--primary-hover);
+}
+
+.forgot-pass {
+    display: block;
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #666;
+    text-decoration: none;
+}
+
+.footer-link {
+    text-align: center;
+    margin-top: 1.5rem;
+    display: block;
+    color: #666;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+/* --- Landing Page (Home) --- */
+.hero-section {
+    text-align: center;
+    padding: 4rem 1rem;
+    background-color: var(--bg-light);
+    border-radius: 0 0 50px 50px;
+}
+
+.hero-title {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: var(--text-color);
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto 2rem auto;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 4rem 5%;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.feature-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    width: 300px;
+    text-align: center;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column-reverse; /* Formulario arriba en móvil */
+        padding: 1rem;
+    }
+
+    .form-section {
+        padding-right: 0;
+        width: 100%;
+    }
+
+    .image-section {
+        margin-bottom: 2rem;
+        max-width: 150px;
+    }
+
+    .nav-links {
+        display: none; /* Simplificado para móvil */
+    }
+    
+    .navbar {
+        justify-content: center;
+    }
+}
+        /* Estilos específicos para la página Acerca de */
+.about-container {
+    max-width: 900px;
+    margin: 4rem auto;
+    padding: 2rem;
+    text-align: center;
+    }
+
+    .about-container h2 {
+       font-size: 2.5rem;
+        color: var(--primary-hover);
+        margin-bottom: 1.5rem;
+        }
+
+    .about-container p {
+        font-size: 1.1rem;
+        line-height: 1.8;
+        margin-bottom: 1.5rem;
+            text-align: left;
+        }
+        
+        .mission-grid {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            margin-top: 3rem;
+        }
+        
+        .mission-item {
+            flex: 1;
+            padding: 1.5rem;
+            background-color: var(--bg-light);
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .mission-item h4 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .about-container {
+                margin: 2rem 1rem;
+            }
+            .mission-grid {
+                flex-direction: column;
+            }
+        }
+
+        /* --- Estilos Añadidos para DASHBOARD y CREAR SALIDA --- */
+
+/* DASHBOARD (Wireframe 3) */
+.dashboard-container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 5%;
+}
+
+.welcome-header {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    font-weight: 300;
+}
+
+.cta-patch {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 3rem;
+    transition: background-color 0.3s;
+}
+
+.quick-actions {
+    margin-top: 1.5rem;
+}
+
+.quick-actions h3 {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.action-button {
+    background-color: white;
+    color: var(--text-color);
+    padding: 10px 20px;
+    border: 1px solid var(--input-border);
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.2s;
+}
+
+.action-button:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 2px 5px rgba(0, 123, 255, 0.1);
+}
+
+/* CREAR SALIDA (Wireframe 4) - Reutiliza .main-container y .form-section */
+.create-form-section {
+    flex: 1.5; /* Más espacio al formulario */
+    padding-right: 2rem;
+    max-width: 600px;
+}
+
+.create-form-section h1 {
+    font-size: 2rem;
+    margin-bottom: 3rem;
+}
+
+/* EXPLORAR/CREAR SALIDA (Wireframe 5) */
+.search-bar-lg {
+    background-color: var(--bg-light);
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    border: none;
+    width: 100%;
+    margin-bottom: 3rem;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.search-bar-lg::placeholder {
+    color: #999;
+}
+
+.destinations-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 4rem;
+    justify-content: space-between;
+}
+
+.destination-card {
+    width: calc(25% - 15px); /* 4 cards por fila con gap */
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: transform 0.2s;
+    background: white;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.destination-card p {
+    padding: 10px;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Responsividad para Cards */
+@media (max-width: 1024px) {
+    .destination-card {
+        width: calc(50% - 10px); /* 2 cards por fila */
+    }
+}
+@media (max-width: 600px) {
+    .destination-card {
+        width: 100%; /* 1 card por fila */
+    }
+}
